@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4fc3f7" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#4fc3f7"/>
+      <stop offset="1" stop-color="#4fc3f7" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .dot{animation:mv 4s linear infinite}
+      @keyframes mv{from{transform:translateX(0)}to{transform:translateX(1100px)}}
+    </style>
+  </defs>
+  <rect x="50" y="24" width="1100" height="2" fill="url(#g)"/>
+  <circle cx="50" cy="25" r="4" fill="#4fc3f7" class="dot"/>
+  <text x="600" y="66" text-anchor="middle" class="t" font-size="15" fill="#8b9bab">Obrigado pela visita  ·  bora conversar?</text>
+</svg>
